@@ -30,7 +30,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 * AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](https://github.com/dalemi666/ArduinoELS/files/10098056/AMT102-V-datasheet.pdf)
 
 # DESCRIPTION
-Work in progress..
+Work in progress...
 
 
 
