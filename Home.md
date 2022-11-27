@@ -8,6 +8,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 
 # BOM
 * 1 x Arduino UNO
+* 1 x LCD 16x2 [Olimex](https://www.olimex.com/Products/Duino/Shields/SHIELD-LCD16x2/open-source-hardware) , [Mouser](https://www.mouser.it/ProductDetail/Olimex-Ltd/SHIELD-LCD-16X2?qs=J7x7253A5u648zrOBSewkA%3D%3D&gclid=Cj0KCQiAsoycBhC6ARIsAPPbeLu_jEffOB8IIknJeQpOPuHdUPCckwJhTo6h2fUdIXRL54KXZMR5NxMaAvVOEALw_wcB)
 * 1 x Pololu H-Bridge, ex. 18v15 or similar with PWM/DIR mode supported [Pololu 18v15](https://www.pololu.com/product/755)
 * 2 x Encoder [AMT102](https://www.digikey.it/it/products/detail/cui-devices/AMT102-V/827015)
 * 1 x Brushed DC motor
@@ -20,7 +21,8 @@ My first work on GitHub will be to translate all my variables name and comments 
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
 * GPIO (3, 5) --> Quadrature encoder (servo motor tool feeder) input (A, B)
 * GPIO (10, 11) --> H-Bridge (DIR, PWM)
-* 5 Volt output from H-Bridge BEC to --> Arduino UNO and encoders
+* 5 Volt output from H-Bridge BEC to --> Arduino UNO and encoders supply lines
+* GND is common to all boards
 * H-Bridge outputs (A, B) --> Servo motor power lines 
 
 ## Encoders
