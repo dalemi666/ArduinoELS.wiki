@@ -11,7 +11,7 @@
 * 1 x DC power supply
 
 # HARDWARE SETTINGS
-![ELS](https://user-images.githubusercontent.com/25441511/204132320-45f00b48-b162-40d2-9b2c-ffba89a8b918.png)
+![ELS](img/ELS.png)
 
 ## Connections
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
