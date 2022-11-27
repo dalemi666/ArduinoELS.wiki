@@ -15,7 +15,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 * 1 x DC power supply
 
 # HARDWARE SETTINGS
-![ELS](https://user-images.githubusercontent.com/25441511/204033951-a2404f00-a3ef-43c4-b2ea-ec37c6baa256.png)
+![ELS](https://user-images.githubusercontent.com/25441511/204132320-45f00b48-b162-40d2-9b2c-ffba89a8b918.png)
 
 ## Pinout
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
