@@ -13,19 +13,18 @@ My first work on GitHub will be to translate all my variables name and comments 
 * 1 x Brushed DC motor
 * 1 x DC power supply
 
-# SCHEMATIC
-## Pinout
+# HARDWARE SETTINGS
 ![ELS](https://user-images.githubusercontent.com/25441511/204033951-a2404f00-a3ef-43c4-b2ea-ec37c6baa256.png)
 
+## Pinout
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
 * GPIO (3, 5) --> Quadrature encoder (servo motor tool feeder) input (A, B)
 * GPIO (10, 11) --> H-Bridge (DIR, PWM)
 * 5 Volt output from H-Bridge BEC to --> Arduino UNO and encoders
 * H-Bridge outputs (A, B) --> Servo motor power lines 
 
-# HARDWARE SETTINGS
+## Encoders
 * AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](https://github.com/dalemi666/ArduinoELS/files/10098056/AMT102-V-datasheet.pdf)
-
 
 # DESCRIPTION
 Work in progress..
