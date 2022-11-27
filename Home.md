@@ -25,8 +25,8 @@
 ## Encoders settings
 * AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](https://github.com/dalemi666/ArduinoELS/files/10098056/AMT102-V-datasheet.pdf)
 
-# DESCRIPTION
-Work in progress...
+# PROJECT DESCRIPTION
+* Work in progress...
 
 # TODO
 * Translate all my variable names and comments from Italian to English..
