@@ -1,7 +1,3 @@
-Welcome to the ArduinoELS wiki!
-
-My first work on GitHub will be to translate all my variables name and comments fro Italian to English
-
 # VIDEO
 [ArduinoELS video 1](https://www.youtube.com/watch?v=R2N3Vt5ZQ9w) <br>
 [ArduinoELS video 2](https://www.youtube.com/watch?v=t7haTgEgzCQ)
@@ -32,5 +28,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 # DESCRIPTION
 Work in progress...
 
+# TODO
+* Translate all my variable names and comments from Italian to English..
 
 
