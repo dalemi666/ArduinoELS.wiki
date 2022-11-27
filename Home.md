@@ -23,7 +23,7 @@
 * H-Bridge outputs (A, B) --> Servo motor power lines 
 
 ## Encoders settings
-* AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](https://github.com/dalemi666/ArduinoELS/files/10098056/AMT102-V-datasheet.pdf)
+* AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](docs/AMT102-V-datasheet.pdf)
 
 # PROJECT DESCRIPTION
 * Work in progress...
