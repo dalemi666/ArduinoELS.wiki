@@ -21,6 +21,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
 * GPIO (3, 5) --> Quadrature encoder (servo motor tool feeder) input (A, B)
 * GPIO (10, 11) --> H-Bridge (DIR, PWM)
+* GPIO (0[RXD], 1[TXD], A4[SDA], A5[SLC]) --> LCD Olimex 16x2
 * 5 Volt output from H-Bridge BEC to --> Arduino UNO and encoders supply lines
 * GND is common to all boards
 * H-Bridge outputs (A, B) --> Servo motor power lines 
