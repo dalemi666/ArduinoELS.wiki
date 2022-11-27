@@ -12,7 +12,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 * 1 x Pololu H-Bridge, ex. 18v15 or similar with PWM/DIR mode supported [Pololu 18v15](https://www.pololu.com/product/755)
 * 2 x Encoder [AMT102](https://www.digikey.it/it/products/detail/cui-devices/AMT102-V/827015)
 * 1 x Brushed DC motor
-* 1 x DC power supply [prova](/img/Olimex16x2.png)
+* 1 x DC power supply ![prova](img/Olimex16x2.png)
 
 # HARDWARE SETTINGS
 ![ELS](https://user-images.githubusercontent.com/25441511/204132320-45f00b48-b162-40d2-9b2c-ffba89a8b918.png)
