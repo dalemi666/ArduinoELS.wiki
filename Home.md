@@ -14,7 +14,12 @@ My first work on GitHub will be to translate all my variables name and comments 
 * 1 x DC power supply
 
 # SCHEMATIC
+## Pinout
 ![ELS](https://user-images.githubusercontent.com/25441511/204033951-a2404f00-a3ef-43c4-b2ea-ec37c6baa256.png)
+
+* GPIO (2, 4)   --> Quadrature encoder (lathe spindle) input (A, B)
+* GPIO (3, 5)   --> Quadrature encoder (servo motor tool feeder) input (A, B)
+* GPIO (10, 11) --> H-Bridge (DIR, PWM)
 
 # DESCRIPTION
 Work in progress..
