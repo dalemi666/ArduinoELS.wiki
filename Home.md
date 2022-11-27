@@ -17,7 +17,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 # HARDWARE SETTINGS
 ![ELS](https://user-images.githubusercontent.com/25441511/204132320-45f00b48-b162-40d2-9b2c-ffba89a8b918.png)
 
-## Pinout
+## Connections
 * GPIO (2, 4) --> Quadrature encoder (lathe spindle) input (A, B)
 * GPIO (3, 5) --> Quadrature encoder (servo motor tool feeder) input (A, B)
 * GPIO (10, 11) --> H-Bridge (DIR, PWM)
@@ -26,7 +26,7 @@ My first work on GitHub will be to translate all my variables name and comments 
 * GND is common to all boards
 * H-Bridge outputs (A, B) --> Servo motor power lines 
 
-## Encoders
+## Encoders settings
 * AMT102 Encoders resolution set to 48 cpr --> [AMT102-V-datasheet.pdf](https://github.com/dalemi666/ArduinoELS/files/10098056/AMT102-V-datasheet.pdf)
 
 # DESCRIPTION
